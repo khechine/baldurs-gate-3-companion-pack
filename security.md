@@ -134,4 +134,4 @@ instead of running an old one.
 
 ---
 
-*baldurs-gate-3-companion-pack · Updated 2027-01-01 · Shared under the MIT License*
+*baldurs-gate-3-companion-pack · Updated 2027-01-02 · Shared under the MIT License*
